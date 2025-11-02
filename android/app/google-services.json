@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "570056783845",
+    "project_id": "parkinmanagementsystem",
+    "storage_bucket": "parkinmanagementsystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570056783845:android:4902468a4bd7d60443a10c",
+        "android_client_info": {
+          "package_name": "com.example.parkinmanagementsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_-EcOcKt0V0wtjNvKkwgItscR89TdqzQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
